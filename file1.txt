@@ -1,2 +1,9 @@
+<<<<<<< HEAD
 experiment
 nokkunnu
+=======
+
+Hello from master branch
+
+masterrrrrrrrr neeengalaaaaaaaaa
+>>>>>>> master
